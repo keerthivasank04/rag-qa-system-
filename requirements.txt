@@ -1,0 +1,4 @@
+sentence-transformers==3.0.1
+chromadb==0.5.3
+requests==2.32.3
+pypdf==4.3.1
